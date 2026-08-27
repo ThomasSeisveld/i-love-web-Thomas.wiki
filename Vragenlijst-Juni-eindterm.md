@@ -1,29 +1,48 @@
 Vragenlijst blok 4
 1. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
 
-🐔
 Ik probeer zo min mogelijk onnodige JavaScript te schrijven om de snelheid van mijn pagina te optimaliseren. Alleen voor de pleasurable laag gebruik ik client side animatie JavaScript.
+[Pleasurable ui](https://github.com/roxyfokker/pleasurable-ui/pull/94)
+
+🐔
 
 
+2. Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen.
 
-2. Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 
+ik gebruik console.log om te kijken wat er fout gaat 
+[console.log](https://developer.mozilla.org/en-US/docs/Web/API/console/log_static) 
 
-🐔 ik gebruik console.log om te kijken wat er fout gaat 
+🐔 
+
 
 3. Ik kan GET en POST routes aanmaken en request parameters gebruiken 
-🐔 data ophalen en versturen kan ik 
-[Link](https://github.com/ThomasSeisveld/proof-of-concept/blob/main/server.js)
+data ophalen en versturen kan ik 
+[GET en POST](https://github.com/ThomasSeisveld/proof-of-concept/blob/main/server.js)
+
+🐔 
 
 4. Ik kan server-side JSON data fetchen uit een REST API
-🐔 Data ophalen [link](https://github.com/ThomasSeisveld/proof-of-concept/blob/main/server.js)
+Data ophalen [FETCH](https://github.com/ThomasSeisveld/proof-of-concept/blob/main/server.js)
+
+🐔
 
 5. Ik kan data uit een REST API filteren, sorteren en zoeken via query parameters
-Sorteren 🐔. [Link](https://github.com/roxyfokker/pleasurable-ui/issues/28)
+Sorteren. [Filters en sorteren](https://github.com/roxyfokker/pleasurable-ui/issues/28)
+
+🐔
 
 6. Ik snap wat de async en await keywords doen in JavaScript code
+
+[async function](https://github.com/ThomasSeisveld/proof-of-concept/blob/0c9423c73e0cc58874af02eb3c994a8bb0153d7f/server.js#L77-L139)
+
+
+
 😅
 
 7. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
+
+[catch](https://github.com/ThomasSeisveld/proof-of-concept/blob/0c9423c73e0cc58874af02eb3c994a8bb0153d7f/server.js#L77-L139)
+
 🤓 redelijk nog niet gespecialiseerd 
 
 8. Ik kan met een client-side fetch een werkend formulier verrijken
